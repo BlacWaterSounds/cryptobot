@@ -1,0 +1,4 @@
+# .gitignore
+requirements.txt
+initiator.cfg
+FIX44.xml

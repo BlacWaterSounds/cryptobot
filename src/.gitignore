@@ -1,0 +1,7 @@
+# .gitignore
+.env
+config/initiator.cfg
+data/
+logs/
+__pycache__/
+venv/
